@@ -88,9 +88,9 @@ extra:
   generator: false   # прибирає "Made with Material"
   # Посилання шапки й підвалу (ті самі, що в cartium-website/src/config.ts)
   site_url_main: https://cartium.store/
-  signup_url: https://t.me/cartium_support_bot?start=connect
-  bot_url: https://t.me/cartium_support_bot
-  bot_handle: cartium_support_bot
+  signup_url: https://t.me/cartium_bot?start=connect
+  bot_url: https://t.me/cartium_bot
+  bot_handle: cartium_bot
   # Питання пишуть людині, а не боту: бот лише створює магазини.
   support_url: https://t.me/cartium_support
   support_handle: cartium_support
